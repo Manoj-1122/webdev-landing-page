@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Unique Landing Page</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav>
+    <div class="logo">
+      <img src="<img src="Logo.png" alt="RSR Innovations"> <!-- Replace with your logo -->
+      
+    </div>
+    <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+    <ul id="menu">
+      <li><a href="#">Home</a></li>
+      <li><a href="#features">Features</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h1>Welcome to RSR Innovations</h1>
+    <p>
+      Where creativity meets technology. We design modern, responsive, and powerful 
+      solutions that help your business grow and stand out.
+    </p>
+    <a href="#about" class="btn">Discover More</a>
+  </section>
+
+  <!-- Features Section -->
+  <section class="features" id="features">
+    <div class="feature">
+      <h3>⚡ Fast</h3>
+      <p>Lightning-fast performance optimized for today’s users.</p>
+    </div>
+    <div class="feature">
+      <h3>📱 Responsive</h3>
+      <p>Our designs look perfect on any device or screen size.</p>
+    </div>
+    <div class="feature">
+      <h3>🎨 Unique</h3>
+      <p>Crafted with creativity to give your brand a distinct identity.</p>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="about" id="about">
+    <img src="brand-image.jpg" alt="About My Brand"> <!-- Replace with your brand image -->
+    <div class="about-text">
+      <h2>About MyBrand</h2>
+      <p>
+        At MyBrand, we believe in making technology human-centric.  
+        From sleek web designs to powerful applications, we help brands 
+        create experiences that impress and inspire.  
+        Our passion lies in blending innovation with simplicity.
+      </p>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="contact" id="contact">
+    <div class="contact-form">
+      <h2>Contact Us</h2>
+      <form>
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea rows="5" placeholder="Your Message" required></textarea>
+        <button type="submit" class="btn">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 MyBrand. Crafted with ❤️ for your success.</p>
+  </footer>
+
+  <!-- Mobile Menu Script -->
+  <script>
+    function toggleMenu() {
+      document.getElementById("menu").classList.toggle("show");
+    }
+  </script>
+</body>
+</html>
